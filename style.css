@@ -1,0 +1,23 @@
+.card{
+    width: 350px;
+    background-color:rgb(223, 31, 45);
+    border: 2px solid rgb(107, 105, 105);
+    color: black;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.image{
+    width: 100%;
+}
+h1{
+    margin: 0px;
+}
+.pad{
+    padding: 0px 15px
+}
+.btn{
+   background-color: rgb(43, 55, 132); 
+   color: rgb(255, 255, 255);
+   border-radius: 5px;
+   cursor: pointer;
+}
